@@ -42,7 +42,7 @@ const select = () => {
       :class="{ selected: folder.id === selected }"
       @click="select"
     >
-      <span v-if="folder.children?.length" @click="toggle" class="arrow">
+      <span v-if="folder.children?.length" @click.stop="toggle" class="arrow">
         {{ open ? "▼" : "▶" }}
       </span>
 
